@@ -21,3 +21,5 @@ The API folder contains code to run specific queries in the database without hav
 4. `$group` by the timebin number and count
 5. Use the counts to plot the timeline
 
+## API.py
+Creates a Flask web server, to be able to query the server on using web endpoints
