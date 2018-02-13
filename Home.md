@@ -15,7 +15,7 @@ Resources for both are located below:
 * Python3:
    * [Tutorial](https://www.learnpython.org/)
    * [Documentation](https://docs.python.org/3/index.html)
-* Git
+* Git/ Github
    * [Tutorial](https://git-scm.com/docs/gittutorial)
    * [Interactive Website](https://try.github.io/levels/1/challenges/1)
 
