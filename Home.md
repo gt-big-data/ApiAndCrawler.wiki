@@ -15,7 +15,9 @@ Resources for both are located below:
 * Python3:
    * [Tutorial](https://www.learnpython.org/)
    * [Documentation](https://docs.python.org/3/index.html)
-* [Git and Github](https://github.com/gt-big-data/wiki/wiki/Git-and-Github)
+* Git
+   * [Tutorial](https://git-scm.com/docs/gittutorial)
+   * [Interactive Website](https://try.github.io/levels/1/challenges/1)
 
 ## Next Steps
 The main thing that needs to be done is to update the entire codebase from Python2 to Python3. Other suggestions are located at the [Next Steps](https://github.com/gt-big-data/ApiAndCrawler/wiki/NextSteps)
