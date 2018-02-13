@@ -3,6 +3,8 @@ The crawler subfolder contains the code to query the Twitter API, and preprocess
 ## download.py
 Queries the Twitter API, and creates new Tweet objects to populate the database
 
+Creates a bounding box, so we only store Tweets made in the continental U.S. (with some from North Mexico and South Canada).
+
 ## tweet.py
 Defines tweet object, so we can pass into the database
 
