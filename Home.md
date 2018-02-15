@@ -3,7 +3,7 @@ Welcome to the API and Crawler repository!
 This wiki contains code documentation, information about committing, and stylistic requirements for writing code.
 
 ## Accessing the Server
-The server on which the code is located is at `143.215.138.132`, but this is only accessible using the Georgia Tech network. If you are off campus, you must use the Georgia Tech VPN to access the server.
+The server on which the code is located is at `143.215.138.132:5000`, but this is only accessible using the Georgia Tech network. If you are off campus, you must use the Georgia Tech VPN to access the server.
 
 ## First Steps
 This repository relies heavily on Python and interfacing with a MongoDB server, so it will be very useful to learn both.
