@@ -24,7 +24,7 @@ To keep our code readable, we need to keep the number of functions that we nest 
 ```python
 some_function(some_other_function(), some_other_function())
 ```
-abstract the intermediate functions to variables elsewhere, and call it.
+save the values of the intermediate functions to variables, and call the main function using the saved values. E.g.
 ```python
 x, y = some_other_function(), some_other_function()
 some_function(x, y)
