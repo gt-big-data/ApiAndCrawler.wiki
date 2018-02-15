@@ -20,4 +20,4 @@ Resources for both are located below:
    * [Interactive Website](https://try.github.io/levels/1/challenges/1)
 
 ## Next Steps
-The main thing that needs to be done is to update the entire codebase from Python2 to Python3. Other suggestions are located at the [Next Steps](https://github.com/gt-big-data/ApiAndCrawler/wiki/NextSteps.
+The main thing that needs to be done is to update the entire codebase from Python2 to Python3. Other suggestions are located at the [Next Steps](https://github.com/gt-big-data/ApiAndCrawler/wiki/NextSteps).
