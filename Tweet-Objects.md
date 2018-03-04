@@ -1,6 +1,6 @@
 The Tweet object is stored in the database as follow:
 
-```python
+```javascript
 'Tweet': {
    'guid',
    'text',
