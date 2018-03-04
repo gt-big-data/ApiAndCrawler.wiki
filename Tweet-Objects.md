@@ -2,7 +2,7 @@ The Tweet object is stored in the database as follow:
 
 ```
 "Tweet": {
-   'guid',
+   'guid' = (int) Twitter's internal ID for the Tweet,
    'text',
    'author_id',
    'author_name' = (string) The Twitter handle of the author,
