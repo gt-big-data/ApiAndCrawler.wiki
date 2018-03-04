@@ -2,7 +2,7 @@ The Tweet object is stored in the database as follow:
 
 ```json
 'Tweet': {
-   'guid',
+   "guid",
    'text',
    'author_id',
    'author_name': The Twitter handle of the author,
