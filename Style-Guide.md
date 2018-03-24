@@ -1,5 +1,7 @@
 To keep our code across repositories consistent, we will be enforcing a style guide on all code commits. This covers things from how to comment your methods, how to indent your code, and proper ways to call functions.
 
+To automatically test your code's checkstyle against these rules, you can install `pycodestyle` from pip with `pip install pycodestyle`, and then run `pycodestyle name_of_file` to find errors in the checkstyle of your code. 
+
 ## Tabs or Spaces
 To indent your code, use *tabs*.
 
